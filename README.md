@@ -19,7 +19,7 @@ I take a problem, choose the right tools, and bring it to production at a contro
 
 | Project | What it shows |
 |---|---|
-| [**maritime-rag-agents**](../maritime-rag-agents) | Multi-agent assistant over public maritime documents: own MCP servers, eval harness, Kubernetes deploy, cost analysis. *In progress.* |
+| [**maritime-rag-agents**](https://github.com/soadleonidas-creator/maritime-rag-agents) | Multi-agent assistant over public maritime documents: own MCP servers, eval harness, Kubernetes deploy, cost analysis. *In progress.* |
 | *Cross-domain project* | Same architecture applied to a different domain. *Planned.* |
 | *Coming soon* | |
 
